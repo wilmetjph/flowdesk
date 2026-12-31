@@ -4,6 +4,8 @@ A responsive pricing page built with HTML, CSS and vanilla JavaScript.
 
 **[Live Demo](https://wilmetjph.github.io/flowdesk/)**
 
+![Application preview](screenshots/preview.png)
+
 ## About the project
 
 Flowdesk is a front-end development project featuring a responsive pricing page, interactive FAQ section and contact form interface.
